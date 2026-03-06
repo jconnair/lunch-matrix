@@ -1,11 +1,5 @@
 [
   {
-    "name": "Qdoba",
-    "categories": [
-      "Burrito"
-    ]
-  },
-  {
     "name": "Chipotle",
     "categories": [
       "Burrito"
@@ -56,13 +50,6 @@
     ]
   },
   {
-    "name": "Beef O' Brady's",
-    "categories": [
-      "Cheeseburger",
-      "Bar Food"
-    ]
-  },
-  {
     "name": "Slyder's",
     "categories": [
       "Cheeseburger",
@@ -71,14 +58,6 @@
   },
   {
     "name": "BW3's",
-    "categories": [
-      "Cheeseburger",
-      "Bar Food",
-      "American"
-    ]
-  },
-  {
-    "name": "W.O. Wright's",
     "categories": [
       "Cheeseburger",
       "Bar Food",
@@ -97,26 +76,6 @@
     "categories": [
       "Cheeseburger",
       "Fast Food"
-    ]
-  },
-  {
-    "name": "One Eyed Jack's",
-    "categories": [
-      "Cheeseburger",
-      "Bar Food"
-    ]
-  },
-  {
-    "name": "Cold Beer and Cheeseburgers",
-    "categories": [
-      "Cheeseburger"
-    ]
-  },
-  {
-    "name": "LaRossa's",
-    "categories": [
-      "Italian",
-      "Pizza"
     ]
   },
   {
@@ -142,14 +101,6 @@
     ]
   },
   {
-    "name": "Spinoza's",
-    "categories": [
-      "Italian",
-      "Sit Down",
-      "Pizza"
-    ]
-  },
-  {
     "name": "Cassano's",
     "categories": [
       "Italian",
@@ -157,32 +108,10 @@
     ]
   },
   {
-    "name": "Bravo",
-    "categories": [
-      "Italian",
-      "Fancy"
-    ]
-  },
-  {
     "name": "DiBella's",
     "categories": [
       "Italian",
       "Sub Sandwich",
-      "Favorite"
-    ]
-  },
-  {
-    "name": "Logan's",
-    "categories": [
-      "Sit Down",
-      "American"
-    ]
-  },
-  {
-    "name": "Caddy's",
-    "categories": [
-      "Sit Down",
-      "Bar Food",
       "Favorite"
     ]
   },
@@ -201,27 +130,6 @@
     ]
   },
   {
-    "name": "Fox and Hound",
-    "categories": [
-      "Sit Down",
-      "Fancy"
-    ]
-  },
-  {
-    "name": "Max and Erma's",
-    "categories": [
-      "Sit Down",
-      "Favorite"
-    ]
-  },
-  {
-    "name": "TGI Friday's",
-    "categories": [
-      "Sit Down",
-      "Fancy"
-    ]
-  },
-  {
     "name": "Elsa's",
     "categories": [
       "Sit Down",
@@ -235,32 +143,11 @@
     ]
   },
   {
-    "name": "IHOP",
-    "categories": [
-      "Sit Down",
-      "American"
-    ]
-  },
-  {
     "name": "El Rancho Grande",
     "categories": [
       "Sit Down",
       "Mexican",
       "Favorite"
-    ]
-  },
-  {
-    "name": "Primanti Bro's",
-    "categories": [
-      "Sit Down"
-    ]
-  },
-  {
-    "name": "Christopher's",
-    "categories": [
-      "Sit Down",
-      "American",
-      "Fancy"
     ]
   },
   {
@@ -368,20 +255,7 @@
     ]
   },
   {
-    "name": "Smokin' Ace's",
-    "categories": [
-      "Dirty",
-      "Bar Food"
-    ]
-  },
-  {
     "name": "Skyline",
-    "categories": [
-      "Dirty"
-    ]
-  },
-  {
-    "name": "Saya Korean",
     "categories": [
       "Dirty"
     ]
@@ -422,12 +296,6 @@
     "categories": [
       "Sub Sandwich",
       "Favorite"
-    ]
-  },
-  {
-    "name": "RolyPoly",
-    "categories": [
-      "Sub Sandwich"
     ]
   },
   {
@@ -474,12 +342,6 @@
     ]
   },
   {
-    "name": "Rocky's Pizza",
-    "categories": [
-      "Pizza"
-    ]
-  },
-  {
     "name": "Flying Pizza",
     "categories": [
       "Pizza"
@@ -510,39 +372,6 @@
     ]
   },
   {
-    "name": "Clancy's",
-    "categories": [
-      "Bar Food"
-    ]
-  },
-  {
-    "name": "Ticket's",
-    "categories": [
-      "Bar Food",
-      "Greek / Seafood"
-    ]
-  },
-  {
-    "name": "Salsa's",
-    "categories": [
-      "Mexican",
-      "Buffet"
-    ]
-  },
-  {
-    "name": "Don Pablo's",
-    "categories": [
-      "Mexican"
-    ]
-  },
-  {
-    "name": "Abuelo's",
-    "categories": [
-      "Mexican",
-      "Fancy"
-    ]
-  },
-  {
     "name": "El Toro",
     "categories": [
       "Mexican"
@@ -552,12 +381,6 @@
     "name": "Taqueria Mixteca",
     "categories": [
       "Mexican"
-    ]
-  },
-  {
-    "name": "Big Boy",
-    "categories": [
-      "American"
     ]
   },
   {
@@ -599,22 +422,10 @@
     ]
   },
   {
-    "name": "Airway Kitchen",
-    "categories": [
-      "American"
-    ]
-  },
-  {
     "name": "Panera",
     "categories": [
       "American",
       "Favorite"
-    ]
-  },
-  {
-    "name": "Woody's BBQ",
-    "categories": [
-      "American"
     ]
   },
   {
@@ -637,12 +448,6 @@
   },
   {
     "name": "Texas Roadhouse",
-    "categories": [
-      "Fancy"
-    ]
-  },
-  {
-    "name": "Mimi's Cafe",
     "categories": [
       "Fancy"
     ]
@@ -719,18 +524,6 @@
     ]
   },
   {
-    "name": "Laska",
-    "categories": [
-      "Asian"
-    ]
-  },
-  {
-    "name": "Flying Tiger",
-    "categories": [
-      "Asian"
-    ]
-  },
-  {
     "name": "Tik's Thai",
     "categories": [
       "Asian"
@@ -755,21 +548,7 @@
     ]
   },
   {
-    "name": "Pita Wrap",
-    "categories": [
-      "Asian",
-      "Greek / Seafood",
-      "Favorite"
-    ]
-  },
-  {
     "name": "Kawali",
-    "categories": [
-      "Asian"
-    ]
-  },
-  {
-    "name": "Sima",
     "categories": [
       "Asian"
     ]
@@ -778,13 +557,6 @@
     "name": "Akashi Sushi",
     "categories": [
       "Asian"
-    ]
-  },
-  {
-    "name": "Greek Isle Deli",
-    "categories": [
-      "Greek / Seafood",
-      "Favorite"
     ]
   },
   {
