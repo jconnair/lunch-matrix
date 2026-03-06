@@ -793,4 +793,55 @@
       "Greek / Seafood"
     ]
   }
+  {
+    "name": "Hoshi Ramen",
+    "categories": [
+      "Asian"
+    ]
+  }
+  {
+    "name": "House of Thai",
+    "categories": [
+      "Asian"
+    ]
+  }
+  {
+    "name": "Tandoori Crust Pizza",
+    "categories": [
+      "Asian",
+      "Pizza"
+    ]
+  }
+  {
+    "name": "Tokyo Grill & Sushi",
+    "categories": [
+      "Fancy",
+      "Asian",
+      "Buffet"
+    ]
+  }
+  {
+    "name": "Tres Hermanos",
+    "categories": [
+      "Mexican"
+    ]
+  }
+  {
+    "name": "Twist Indian Grill",
+    "categories": [
+      "Asian"
+    ]
+  }
+  {
+    "name": "Gyro Palace",
+    "categories": [
+      "Greek / Seafood"
+    ]
+  }
+  {
+    "name": "Wat Da Pho",
+    "categories": [
+      "Asian"
+    ]
+  }
 ]
