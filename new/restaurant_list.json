@@ -65,13 +65,6 @@
     ]
   },
   {
-    "name": "Wendy's",
-    "categories": [
-      "Cheeseburger",
-      "Fast Food"
-    ]
-  },
-  {
     "name": "Steak and Shake",
     "categories": [
       "Cheeseburger",
@@ -98,13 +91,6 @@
     "categories": [
       "Italian",
       "Fancy"
-    ]
-  },
-  {
-    "name": "Cassano's",
-    "categories": [
-      "Italian",
-      "Pizza"
     ]
   },
   {
@@ -151,29 +137,10 @@
     ]
   },
   {
-    "name": "Burger King",
-    "categories": [
-      "Fast Food"
-    ]
-  },
-  {
-    "name": "Subway",
-    "categories": [
-      "Fast Food",
-      "Sub Sandwich"
-    ]
-  },
-  {
     "name": "Chick-fil-A",
     "categories": [
       "Fast Food",
       "Favorite"
-    ]
-  },
-  {
-    "name": "McDonald's",
-    "categories": [
-      "Fast Food"
     ]
   },
   {
@@ -191,33 +158,9 @@
     ]
   },
   {
-    "name": "KFC",
-    "categories": [
-      "Fast Food"
-    ]
-  },
-  {
-    "name": "Arby's",
-    "categories": [
-      "Fast Food"
-    ]
-  },
-  {
-    "name": "Sonic",
-    "categories": [
-      "Fast Food"
-    ]
-  },
-  {
     "name": "Rally's",
     "categories": [
       "Fast Food",
-      "Dirty"
-    ]
-  },
-  {
-    "name": "Hardee's",
-    "categories": [
       "Dirty"
     ]
   },
@@ -230,12 +173,6 @@
   },
   {
     "name": "Waffle House",
-    "categories": [
-      "Dirty"
-    ]
-  },
-  {
-    "name": "Bagel Shop",
     "categories": [
       "Dirty"
     ]
@@ -262,12 +199,6 @@
   },
   {
     "name": "Dairy Queen",
-    "categories": [
-      "Dirty"
-    ]
-  },
-  {
-    "name": "Food Court",
     "categories": [
       "Dirty"
     ]
@@ -311,32 +242,7 @@
     ]
   },
   {
-    "name": "Pizza Hut",
-    "categories": [
-      "Pizza",
-      "Buffet"
-    ]
-  },
-  {
-    "name": "Marco's",
-    "categories": [
-      "Pizza"
-    ]
-  },
-  {
-    "name": "Domino's",
-    "categories": [
-      "Pizza"
-    ]
-  },
-  {
     "name": "Joe's Pizza",
-    "categories": [
-      "Pizza"
-    ]
-  },
-  {
-    "name": "Jet's",
     "categories": [
       "Pizza"
     ]
@@ -351,24 +257,6 @@
     "name": "Beavercreek Pizza",
     "categories": [
       "Pizza"
-    ]
-  },
-  {
-    "name": "Donato's",
-    "categories": [
-      "Pizza"
-    ]
-  },
-  {
-    "name": "Papa John's",
-    "categories": [
-      "Pizza"
-    ]
-  },
-  {
-    "name": "King's Table",
-    "categories": [
-      "Bar Food"
     ]
   },
   {
@@ -398,25 +286,6 @@
   },
   {
     "name": "Old Hickory BBQ",
-    "categories": [
-      "American"
-    ]
-  },
-  {
-    "name": "Tropical Smoothie",
-    "categories": [
-      "American",
-      "Favorite"
-    ]
-  },
-  {
-    "name": "Hilton Salad",
-    "categories": [
-      "American"
-    ]
-  },
-  {
-    "name": "Bob Evan's",
     "categories": [
       "American"
     ]
@@ -459,13 +328,6 @@
     ]
   },
   {
-    "name": "Red Lobster",
-    "categories": [
-      "Fancy",
-      "Greek / Seafood"
-    ]
-  },
-  {
     "name": "Cheesecake Factory",
     "categories": [
       "Fancy"
@@ -503,18 +365,6 @@
     "categories": [
       "Buffet",
       "Asian"
-    ]
-  },
-  {
-    "name": "Kroger Deli",
-    "categories": [
-      "Buffet"
-    ]
-  },
-  {
-    "name": "Fresh Thyme",
-    "categories": [
-      "Buffet"
     ]
   },
   {
